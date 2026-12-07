@@ -1,0 +1,1 @@
+TLS_MIN_VERSION = "1.2"
